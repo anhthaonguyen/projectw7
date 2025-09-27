@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Trực quan hóa bán hàng</title>
+  {% load static %}
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="{% static 'dashboard/style.css' %}">
+</head>
+<body>
+  <h1>Báo cáo bán hàng</h1>
+
+  <!-- Q1 -->
+  <section>
+    <h2>Q1</h2>
+    <div id="chartQ1"></div>
+  </section>
+
+  <!-- Q2 -->
+  <section>
+    <h2>Q2</h2>
+    <div id="chartQ2"></div>
+  </section>
+<!-- Q3 -->
+  <section>
+    <h2>Q3</h2>
+    <div id="chartQ3"></div>
+  </section>
+<!-- Q4 -->
+  <section>
+    <h2>Doanh thu trung bình theo Ngày trong tuần</h2>
+    <div id="chartWeekday"></div>
+  </section>
+<!-- Q5 -->
+  <section>
+    <h2>Doanh thu TB theo Ngày trong tháng</h2>
+    <div id="chartDayOfMonth"></div>
+  </section>
+
+<!-- Q6 -->
+  <section>
+    <h2>Doanh số bán trung bình theo Khung giờ</h2>
+    <div id="chartHour"></div>
+  </section>
+<!-- Q7 -->
+  <section>
+    <h2>Xác suất bán theo Nhóm hàng</h2>
+    <div id="chartGroupProb"></div>
+  </section>
+
+<!-- Q8 -->
+  <section>
+    <h2>Xác suất bán theo Nhóm hàng và Tháng</h2>
+    <div id="chartGroupMonthProb"></div>
+  </section>
+<!-- ==================== Q9 ==================== -->
+<header class="page-header">
+  <h1>Xác suất bán hàng của các Mặt hàng theo Nhóm hàng</h1>
+</header>
+
+<section class="dashboard-q9">
+  <div class="card"><h3>[BOT] Bột</h3><div id="chartBOT"></div></div>
+  <div class="card"><h3>[SET] Set trà</h3><div id="chartSET"></div></div>
+  <div class="card"><h3>[THO] Trà hoa</h3><div id="chartTHO"></div></div>
+  <div class="card"><h3>[TMX] Trà mix</h3><div id="chartTMX"></div></div>
+  <div class="card"><h3>[TTC] Trà củ, quả sấy</h3><div id="chartTTC"></div></div>
+</section>
+
+<!-- ==================== Q10 ==================== -->
+<header class="page-header">
+  <h1>Xác suất bán hàng của các Mặt hàng theo Nhóm hàng theo từng tháng</h1>
+</header>
+
+<section class="dashboard-q10">
+  <div class="card"><h3>[BOT] Bột</h3><div id="chartBOT_Q10"></div></div>
+  <div class="card"><h3>[SET] Set trà</h3><div id="chartSET_Q10"></div></div>
+  <div class="card"><h3>[THO] Trà hoa</h3><div id="chartTHO_Q10"></div></div>
+  <div class="card"><h3>[TMX] Trà mix</h3><div id="chartTMX_Q10"></div></div>
+  <div class="card"><h3>[TTC] Trà củ, quả sấy</h3><div id="chartTTC_Q10"></div></div>
+</section>
+
+<!-- ==================== Q11 ==================== -->
+  <section>
+    <h2>Q11</h2>
+    <div id="chartQ11"></div>
+  </section>
+
+  <section>
+    <h2>Q12</h2>
+    <div id="chartQ12"></div>
+  </section>
+
+  <!-- JS -->
+  <script src="{% static 'dashboard/script.js' %}?v=5"></script>
+</body>
+</html>
